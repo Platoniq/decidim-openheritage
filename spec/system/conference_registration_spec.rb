@@ -39,7 +39,7 @@ describe "Visit a conference", :perform_enqueued do
         page.visit "/conferences/bla-bla"
       end
 
-      it_behaves_like "renders registration links", "/conferences/bla-bla/registration"
+      it_behaves_like "renders registration links", "/en/conferences/bla-bla/registration"
     end
   end
 end

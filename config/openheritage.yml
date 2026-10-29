@@ -1,0 +1,55 @@
+# Open Heritage settings: Matomo site ids per tenant, Open Heritage and
+# OpenStreetMap hosts, the surveys with the time tracking hacks and extra
+# menu items. They used to live in config/secrets.yml, which Rails 8 no
+# longer reads. Exposed as Rails.application.openheritage.
+default: &default
+  openheritage:
+    decidim.test
+    labs.openheritage.eu
+    ohpraga.pl
+    co-roma.openheritage.eu
+    hswsunderland.openheritage.eu
+    praedikow.openheritage.eu
+    lisboa.openheritage.eu
+    pomaz.openheritage.eu
+  openstreetmaps:
+    ohpraga.pl
+  matomo:
+    id: 2
+    url: https://analytics.platoniq.net/
+    tenants:
+      decidim.test: -1
+      ohpraga.pl: 5
+      co-roma.openheritage.eu: 6
+      hswsunderland.openheritage.eu: 7
+      praedikow.openheritage.eu: 8
+      lisboa.openheritage.eu: 9
+      pomaz.openheritage.eu: 10
+  # provisional hacks for surveys to enable time-tracking
+  timetracker:
+    components: [ 189 ]
+  menu:
+    localhost:
+      blog:
+        key: decidim.components.blogs.name
+        url: /processes/support/f/121/
+        position: 4
+    labs.openheritage.eu:
+      blog:
+        key: decidim.components.blogs.name
+        url: /processes/support/f/121/
+        position: 4
+
+development:
+  <<: *default
+  timetracker:
+    components: [ 5 ]
+
+test:
+  <<: *default
+
+staging:
+  <<: *default
+
+production:
+  <<: *default

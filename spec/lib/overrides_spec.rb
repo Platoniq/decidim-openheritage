@@ -9,7 +9,7 @@ checksums = [
   {
     package: "decidim-admin",
     files: {
-      "/app/views/decidim/admin/static_pages/index.html.erb" => "debf4d3ae461c4c827f8e3242c6e8727"
+      "/app/views/decidim/admin/static_pages/index.html.erb" => "dd661ca316f8497c5725c9ab22e93c68"
     }
   },
   {
@@ -23,25 +23,25 @@ checksums = [
     package: "decidim-forms",
     files: {
       "/app/queries/decidim/forms/questionnaire_user_responses.rb" => "d9a56ef2b9b1e06040143272adf8d7d0",
-      "/app/commands/decidim/forms/response_questionnaire.rb" => "bccc2b66b74ea438ce3364c5bbbfca79"
+      "/app/commands/decidim/forms/response_questionnaire.rb" => "7b733ec0a05bff716a6191a19c936b4a"
     }
   },
   {
     package: "decidim-participatory_processes",
     files: {
-      "/app/models/decidim/participatory_process.rb" => "7a5d16b62827f11d3c15719fdb2a068b"
+      "/app/models/decidim/participatory_process.rb" => "c0ca63c34ae025405cef5a84f7fe9df5"
     }
   },
   {
     package: "decidim-proposals",
     files: {
-      "/app/views/decidim/proposals/proposals/show.html.erb" => "e2c0adf5c283f7396d93207e1b7ab740"
+      "/app/views/decidim/proposals/proposals/show.html.erb" => "54c1771d6aa2563e15d5fb688a721378"
     }
   },
   {
     package: "decidim-surveys",
     files: {
-      "/app/controllers/decidim/surveys/surveys_controller.rb" => "f72e142e4ca46c2d77f5041175dd4faf"
+      "/app/controllers/decidim/surveys/surveys_controller.rb" => "b1d457a654119be2ecf7d0f7c88c0a32"
     }
   },
   {
@@ -54,8 +54,7 @@ checksums = [
       "/app/views/decidim/pages/index.html.erb" => "37c8c372c418138c33671b2fae65ba50",
 
       # layouts
-      "/app/views/layouts/decidim/mailer.html.erb" => "6a08103c75e5db737a38cd365428a177",
-      "/app/views/devise/mailer/invite_private_user.html.erb" => "f978eddb05fa55af2c33ce78c964a2bb"
+      "/app/views/layouts/decidim/mailer.html.erb" => "6a08103c75e5db737a38cd365428a177"
     }
   }
 ]
