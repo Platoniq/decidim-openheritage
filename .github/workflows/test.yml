@@ -30,6 +30,8 @@ jobs:
         with:
           fetch-depth: 1
 
+      - name: Install libvips
+        run: sudo apt-get update && sudo apt-get install -y libvips42
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: ${{ env.RUBY_VERSION }}
