@@ -23,7 +23,7 @@ checksums = [
     package: "decidim-forms",
     files: {
       "/app/queries/decidim/forms/questionnaire_user_responses.rb" => "d9a56ef2b9b1e06040143272adf8d7d0",
-      "/app/commands/decidim/forms/response_questionnaire.rb" => "bccc2b66b74ea438ce3364c5bbbfca79"
+      "/app/commands/decidim/forms/response_questionnaire.rb" => "fd5ca6a6147deeee218f88d8c6cad29b"
     }
   },
   {
@@ -41,7 +41,7 @@ checksums = [
   {
     package: "decidim-surveys",
     files: {
-      "/app/controllers/decidim/surveys/surveys_controller.rb" => "f72e142e4ca46c2d77f5041175dd4faf"
+      "/app/controllers/decidim/surveys/surveys_controller.rb" => "34c2583015c5c9db4ad64ceab3ebd2b4"
     }
   },
   {
