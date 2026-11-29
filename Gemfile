@@ -4,7 +4,7 @@ source "https://rubygems.org"
 
 ruby RUBY_VERSION
 
-DECIDIM_VERSION = "0.32.2"
+DECIDIM_VERSION = "0.32.3"
 
 gem "decidim", DECIDIM_VERSION
 gem "decidim-conferences", DECIDIM_VERSION
@@ -12,16 +12,16 @@ gem "decidim-initiatives", DECIDIM_VERSION
 # gem "decidim-consultations", DECIDIM_VERSION
 gem "decidim-templates", DECIDIM_VERSION
 
-gem "decidim-alternative_landing", git: "https://github.com/Platoniq/decidim-module-alternative_landing", branch: "upgrade/decidim-0.32.2"
-gem "decidim-comparative_stats", git: "https://github.com/Platoniq/decidim-module-comparative_stats", branch: "upgrade/decidim-0.32.2"
+gem "decidim-alternative_landing", git: "https://github.com/Platoniq/decidim-module-alternative_landing", branch: "deps/decidim-0.32.3"
+gem "decidim-comparative_stats", git: "https://github.com/Platoniq/decidim-module-comparative_stats", branch: "deps/decidim-0.32"
 # 0.15.x (Decidim 0.32) is not on RubyGems yet; drop the _awesome_config override once decidim-ice/decidim-module-decidim_awesome#685 is released
 gem "decidim-decidim_awesome", git: "https://github.com/decidim-ice/decidim-module-decidim_awesome", ref: "b54294b"
-gem "decidim-direct_verifications", git: "https://github.com/Platoniq/decidim-verifications-direct_verifications", branch: "upgrade/decidim-0.32.2"
-gem "decidim-navigation_maps", git: "https://github.com/Platoniq/decidim-module-navigation_maps", branch: "upgrade/decidim-0.32.2"
-gem "decidim-notify", git: "https://github.com/Platoniq/decidim-module-notify", branch: "upgrade/decidim-0.32.2"
-gem "decidim-superspaces", git: "https://github.com/Platoniq/decidim-superspace", branch: "upgrade/decidim-0.32.2"
+gem "decidim-direct_verifications", git: "https://github.com/Platoniq/decidim-verifications-direct_verifications", branch: "main"
+gem "decidim-navigation_maps", git: "https://github.com/Platoniq/decidim-module-navigation_maps", branch: "main"
+gem "decidim-notify", git: "https://github.com/Platoniq/decidim-module-notify", branch: "deps/decidim-0.32"
+gem "decidim-superspaces", git: "https://github.com/Platoniq/decidim-superspace", branch: "main"
 gem "decidim-term_customizer", git: "https://github.com/openpoke/decidim-module-term_customizer", branch: "main"
-gem "decidim-time_tracker", git: "https://github.com/Platoniq/decidim-module-time_tracker", branch: "upgrade/decidim-0.32.2"
+gem "decidim-time_tracker", git: "https://github.com/Platoniq/decidim-module-time_tracker", branch: "deps/decidim-0.32.3"
 
 gem "bootsnap", "~> 1.4"
 gem "health_check"

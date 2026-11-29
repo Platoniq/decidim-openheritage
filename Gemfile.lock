@@ -1,7 +1,7 @@
 GIT
   remote: https://github.com/Platoniq/decidim-module-alternative_landing
-  revision: 2141cdc205f0618ebdeef0e3e15161bc80e02793
-  branch: upgrade/decidim-0.32.2
+  revision: c1cdff588e653db5beab717790c0323a7741e5df
+  branch: deps/decidim-0.32.3
   specs:
     decidim-alternative_landing (0.7.0)
       decidim-admin (>= 0.32, < 0.33)
@@ -10,8 +10,8 @@ GIT
 
 GIT
   remote: https://github.com/Platoniq/decidim-module-comparative_stats
-  revision: 2f013948f592c818823a8a0da38e2bb32deb4350
-  branch: upgrade/decidim-0.32.2
+  revision: 600a9554c05f5ddf2f89085681d5d062a832702f
+  branch: deps/decidim-0.32
   specs:
     decidim-comparative_stats (1.8.0)
       chartkick (~> 5.0)
@@ -21,8 +21,8 @@ GIT
 
 GIT
   remote: https://github.com/Platoniq/decidim-module-navigation_maps
-  revision: abe02ef8df5977adc547630c253bf6a17e36b46f
-  branch: upgrade/decidim-0.32.2
+  revision: 9ac9dbe8beb6bc44ba49a76f4521a05ca549940f
+  branch: main
   specs:
     decidim-navigation_maps (1.9.0)
       decidim-admin (>= 0.32, < 0.33)
@@ -30,8 +30,8 @@ GIT
 
 GIT
   remote: https://github.com/Platoniq/decidim-module-notify
-  revision: 4b7f2de3af9ac9b8f7683e1223df9827e493079d
-  branch: upgrade/decidim-0.32.2
+  revision: 3eb4d4c68fb296be07029f6b62b12449043a4595
+  branch: deps/decidim-0.32
   specs:
     decidim-notify (1.0)
       decidim-admin (>= 0.32.0, < 0.33)
@@ -39,8 +39,8 @@ GIT
 
 GIT
   remote: https://github.com/Platoniq/decidim-module-time_tracker
-  revision: be63423fe9f3dbe0503587259fd0df6b47becbf8
-  branch: upgrade/decidim-0.32.2
+  revision: dad6508182118a544d610a3e1617852da4ca307c
+  branch: deps/decidim-0.32.3
   specs:
     decidim-time_tracker (0.8)
       concurrent-ruby (= 1.3.4)
@@ -52,8 +52,8 @@ GIT
 
 GIT
   remote: https://github.com/Platoniq/decidim-superspace
-  revision: 5da6d16b4114b4b70be7009e123cb5c90cbc9fc0
-  branch: upgrade/decidim-0.32.2
+  revision: 14a0ae8f4df6e12a7447a833d204fb4fe3d18c33
+  branch: main
   specs:
     decidim-superspaces (0.5.0)
       decidim-conferences (>= 0.32.0, < 0.33)
@@ -63,12 +63,12 @@ GIT
 
 GIT
   remote: https://github.com/Platoniq/decidim-verifications-direct_verifications
-  revision: bd18710791af9ad62bbe1937d3d7053a9db63292
-  branch: upgrade/decidim-0.32.2
+  revision: ee18fa598886020fa5d2f68fbaf18743f26ddc65
+  branch: main
   specs:
     decidim-direct_verifications (1.8.0)
-      decidim-admin (>= 0.32.0, < 0.33)
-      decidim-core (>= 0.32.0, < 0.33)
+      decidim-admin (>= 0.32.2, < 0.33)
+      decidim-core (>= 0.32.2, < 0.33)
       deface (~> 1.5)
 
 GIT
@@ -183,7 +183,7 @@ GEM
       sshkit (>= 1.6.1, != 1.7.0)
     anonymous_loader (0.1.5)
       version_gem (~> 1.1, >= 1.1.17)
-    appsignal (4.10.0)
+    appsignal (5.0.7)
       logger
       rack (>= 2.0.0)
     ast (2.4.3)
@@ -306,56 +306,56 @@ GEM
     date_validator (0.12.0)
       activemodel (>= 3)
       activesupport (>= 3)
-    decidim (0.32.2)
-      decidim-accountability (= 0.32.2)
-      decidim-admin (= 0.32.2)
-      decidim-api (= 0.32.2)
-      decidim-assemblies (= 0.32.2)
-      decidim-blogs (= 0.32.2)
-      decidim-budgets (= 0.32.2)
-      decidim-comments (= 0.32.2)
-      decidim-core (= 0.32.2)
-      decidim-debates (= 0.32.2)
-      decidim-forms (= 0.32.2)
-      decidim-generators (= 0.32.2)
-      decidim-meetings (= 0.32.2)
-      decidim-pages (= 0.32.2)
-      decidim-participatory_processes (= 0.32.2)
-      decidim-proposals (= 0.32.2)
-      decidim-surveys (= 0.32.2)
-      decidim-system (= 0.32.2)
-      decidim-verifications (= 0.32.2)
-    decidim-accountability (0.32.2)
-      decidim-comments (= 0.32.2)
-      decidim-core (= 0.32.2)
-    decidim-admin (0.32.2)
+    decidim (0.32.3)
+      decidim-accountability (= 0.32.3)
+      decidim-admin (= 0.32.3)
+      decidim-api (= 0.32.3)
+      decidim-assemblies (= 0.32.3)
+      decidim-blogs (= 0.32.3)
+      decidim-budgets (= 0.32.3)
+      decidim-comments (= 0.32.3)
+      decidim-core (= 0.32.3)
+      decidim-debates (= 0.32.3)
+      decidim-forms (= 0.32.3)
+      decidim-generators (= 0.32.3)
+      decidim-meetings (= 0.32.3)
+      decidim-pages (= 0.32.3)
+      decidim-participatory_processes (= 0.32.3)
+      decidim-proposals (= 0.32.3)
+      decidim-surveys (= 0.32.3)
+      decidim-system (= 0.32.3)
+      decidim-verifications (= 0.32.3)
+    decidim-accountability (0.32.3)
+      decidim-comments (= 0.32.3)
+      decidim-core (= 0.32.3)
+    decidim-admin (0.32.3)
       active_link_to (~> 1.0)
-      decidim-core (= 0.32.2)
+      decidim-core (= 0.32.3)
       devise (>= 4.7, < 6.0)
       devise-i18n (~> 1.2)
       devise_invitable (~> 2.0, >= 2.0.9)
-    decidim-api (0.32.2)
-      decidim-core (= 0.32.2)
+    decidim-api (0.32.3)
+      decidim-core (= 0.32.3)
       devise-jwt (>= 0.12.1, < 0.14.0)
       graphql (>= 2.4.17, < 2.7)
       graphql-docs (>= 5, < 7)
       rack-cors (>= 1, < 4)
-    decidim-assemblies (0.32.2)
-      decidim-core (= 0.32.2)
-    decidim-blogs (0.32.2)
-      decidim-admin (= 0.32.2)
-      decidim-comments (= 0.32.2)
-      decidim-core (= 0.32.2)
-    decidim-budgets (0.32.2)
-      decidim-comments (= 0.32.2)
-      decidim-core (= 0.32.2)
-    decidim-comments (0.32.2)
-      decidim-core (= 0.32.2)
+    decidim-assemblies (0.32.3)
+      decidim-core (= 0.32.3)
+    decidim-blogs (0.32.3)
+      decidim-admin (= 0.32.3)
+      decidim-comments (= 0.32.3)
+      decidim-core (= 0.32.3)
+    decidim-budgets (0.32.3)
+      decidim-comments (= 0.32.3)
+      decidim-core (= 0.32.3)
+    decidim-comments (0.32.3)
+      decidim-core (= 0.32.3)
       redcarpet (~> 3.5, >= 3.5.1)
-    decidim-conferences (0.32.2)
-      decidim-core (= 0.32.2)
-      decidim-meetings (= 0.32.2)
-    decidim-core (0.32.2)
+    decidim-conferences (0.32.3)
+      decidim-core (= 0.32.3)
+      decidim-meetings (= 0.32.3)
+    decidim-core (0.32.3)
       active_link_to (~> 1.0)
       acts_as_list (~> 1.0)
       batch-loader (~> 2.0)
@@ -411,19 +411,19 @@ GEM
       valid_email2 (~> 7.0)
       web-push (~> 3.0)
       wisper (~> 3.0)
-    decidim-debates (0.32.2)
-      decidim-comments (= 0.32.2)
-      decidim-core (= 0.32.2)
-    decidim-dev (0.32.2)
+    decidim-debates (0.32.3)
+      decidim-comments (= 0.32.3)
+      decidim-core (= 0.32.3)
+    decidim-dev (0.32.3)
       bullet (~> 8.1.0)
       byebug (>= 11, < 14)
       capybara (~> 3.39)
-      decidim-admin (= 0.32.2)
-      decidim-api (= 0.32.2)
-      decidim-comments (= 0.32.2)
-      decidim-core (= 0.32.2)
-      decidim-generators (= 0.32.2)
-      decidim-verifications (= 0.32.2)
+      decidim-admin (= 0.32.3)
+      decidim-api (= 0.32.3)
+      decidim-comments (= 0.32.3)
+      decidim-core (= 0.32.3)
+      decidim-generators (= 0.32.3)
+      decidim-verifications (= 0.32.3)
       erb_lint (>= 0.8, < 0.10)
       factory_bot_rails (~> 6.2)
       faker (~> 3.2)
@@ -457,42 +457,42 @@ GEM
       w3c_rspec_validators (~> 0.3.0)
       webmock (~> 3.18)
       wisper-rspec (~> 1.0)
-    decidim-forms (0.32.2)
-      decidim-core (= 0.32.2)
-    decidim-generators (0.32.2)
-      decidim-core (= 0.32.2)
-    decidim-initiatives (0.32.2)
-      decidim-admin (= 0.32.2)
-      decidim-comments (= 0.32.2)
-      decidim-core (= 0.32.2)
-      decidim-verifications (= 0.32.2)
-    decidim-meetings (0.32.2)
-      decidim-core (= 0.32.2)
-      decidim-forms (= 0.32.2)
+    decidim-forms (0.32.3)
+      decidim-core (= 0.32.3)
+    decidim-generators (0.32.3)
+      decidim-core (= 0.32.3)
+    decidim-initiatives (0.32.3)
+      decidim-admin (= 0.32.3)
+      decidim-comments (= 0.32.3)
+      decidim-core (= 0.32.3)
+      decidim-verifications (= 0.32.3)
+    decidim-meetings (0.32.3)
+      decidim-core (= 0.32.3)
+      decidim-forms (= 0.32.3)
       icalendar (~> 2.5)
-    decidim-pages (0.32.2)
-      decidim-core (= 0.32.2)
-    decidim-participatory_processes (0.32.2)
-      decidim-core (= 0.32.2)
-    decidim-proposals (0.32.2)
-      decidim-comments (= 0.32.2)
-      decidim-core (= 0.32.2)
+    decidim-pages (0.32.3)
+      decidim-core (= 0.32.3)
+    decidim-participatory_processes (0.32.3)
+      decidim-core (= 0.32.3)
+    decidim-proposals (0.32.3)
+      decidim-comments (= 0.32.3)
+      decidim-core (= 0.32.3)
       doc2text (~> 0.4.0, >= 0.4.8)
       redcarpet (~> 3.5, >= 3.5.1)
-    decidim-surveys (0.32.2)
-      decidim-core (= 0.32.2)
-      decidim-forms (= 0.32.2)
-    decidim-system (0.32.2)
+    decidim-surveys (0.32.3)
+      decidim-core (= 0.32.3)
+      decidim-forms (= 0.32.3)
+    decidim-system (0.32.3)
       active_link_to (~> 1.0)
-      decidim-core (= 0.32.2)
+      decidim-core (= 0.32.3)
       devise (>= 4.7, < 6.0)
       devise-i18n (~> 1.2)
       devise_invitable (~> 2.0, >= 2.0.9)
-    decidim-templates (0.32.2)
-      decidim-core (= 0.32.2)
-      decidim-forms (= 0.32.2)
-    decidim-verifications (0.32.2)
-      decidim-core (= 0.32.2)
+    decidim-templates (0.32.3)
+      decidim-core (= 0.32.3)
+      decidim-forms (= 0.32.3)
+    decidim-verifications (0.32.3)
+      decidim-core (= 0.32.3)
     declarative-builder (0.2.0)
       trailblazer-option (~> 0.1.0)
     declarative-option (0.1.0)
@@ -1252,18 +1252,18 @@ DEPENDENCIES
   capistrano-rails-console
   capistrano-rbenv
   capistrano-sidekiq
-  decidim (= 0.32.2)
+  decidim (= 0.32.3)
   decidim-alternative_landing!
   decidim-comparative_stats!
-  decidim-conferences (= 0.32.2)
+  decidim-conferences (= 0.32.3)
   decidim-decidim_awesome!
-  decidim-dev (= 0.32.2)
+  decidim-dev (= 0.32.3)
   decidim-direct_verifications!
-  decidim-initiatives (= 0.32.2)
+  decidim-initiatives (= 0.32.3)
   decidim-navigation_maps!
   decidim-notify!
   decidim-superspaces!
-  decidim-templates (= 0.32.2)
+  decidim-templates (= 0.32.3)
   decidim-term_customizer!
   decidim-time_tracker!
   faker
@@ -1286,7 +1286,7 @@ DEPENDENCIES
   wicked_pdf (~> 2.1)
 
 RUBY VERSION
-   ruby 3.4.7p58
+   ruby 3.4.13p195
 
 BUNDLED WITH
    2.6.9

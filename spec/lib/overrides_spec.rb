@@ -23,7 +23,7 @@ checksums = [
     package: "decidim-forms",
     files: {
       "/app/queries/decidim/forms/questionnaire_user_responses.rb" => "d9a56ef2b9b1e06040143272adf8d7d0",
-      "/app/commands/decidim/forms/response_questionnaire.rb" => "7b733ec0a05bff716a6191a19c936b4a"
+      "/app/commands/decidim/forms/response_questionnaire.rb" => "fd5ca6a6147deeee218f88d8c6cad29b"
     }
   },
   {
@@ -61,7 +61,9 @@ checksums = [
 
 describe "Overriden files", type: :view do
   checksums.each do |item|
+    # rubocop:disable RSpec/LeakyLocalVariable -- the gem path is looked up once, when the file loads
     spec = Gem::Specification.find_by_name(item[:package])
+    # rubocop:enable RSpec/LeakyLocalVariable
     item[:files].each do |file, signature|
       it "#{spec.gem_dir}#{file} matches checksum" do
         expect(md5("#{spec.gem_dir}#{file}")).to eq(signature)
