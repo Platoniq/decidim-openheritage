@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 # This migration comes from decidim (originally 20250217192438)
-# This file has been modified by `decidim upgrade:migrations` task on 2026-11-29 20:52:58 UTC
+# This file has been modified by `decidim upgrade:migrations` task on 2026-10-29 11:35:34 UTC
 class ConvertUserGroupsIntoUsers < ActiveRecord::Migration[7.0]
   class User < ApplicationRecord
     belongs_to :organization, foreign_key: "decidim_organization_id", class_name: "Decidim::Organization"

@@ -31,12 +31,12 @@ describe "Visit the home page", :perform_enqueued do
 
   before do
     switch_to_host(organization.host)
-    allow(Rails.application.secrets).to receive_messages(menu:, matomo:, openheritage:, timetracker:)
+    allow(Rails.application.openheritage).to receive_messages(menu:, matomo:, openheritage:, timetracker:)
     visit decidim.root_path
   end
 
   it "renders the home page" do
-    expect(page).to have_content("Home")
+    expect(page).to have_content(translated(organization.name))
   end
 
   it "has a custom menu" do

@@ -1,7 +1,8 @@
 # frozen_string_literal: true
 
 # This migration comes from decidim (originally 20261007090000)
-class MakeUserOptionalInActionLogs < ActiveRecord::Migration[7.2]
+# This file has been modified by `decidim upgrade:migrations` task on 2026-11-29 21:16:15 UTC
+class MakeUserOptionalInActionLogs < ActiveRecord::Migration[8.1]
   def up
     change_column_null :decidim_action_logs, :user_id, true
     change_column_null :decidim_action_logs, :user_type, true

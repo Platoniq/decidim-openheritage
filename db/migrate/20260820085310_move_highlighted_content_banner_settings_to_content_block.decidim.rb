@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 # This migration comes from decidim (originally 20250527122040)
-# This file has been modified by `decidim upgrade:migrations` task on 2026-11-29 20:52:58 UTC
+# This file has been modified by `decidim upgrade:migrations` task on 2026-11-29 20:20:47 UTC
 class MoveHighlightedContentBannerSettingsToContentBlock < ActiveRecord::Migration[7.0]
   class Organization < ApplicationRecord
     self.table_name = :decidim_organizations
@@ -13,7 +13,7 @@ class MoveHighlightedContentBannerSettingsToContentBlock < ActiveRecord::Migrati
     Decidim::ContentBlock.reset_column_information
 
     Organization.find_each do |organization|
-      content_block = Decidim::ContentBlock.find_by(organization: organization, scope_name: :homepage, manifest_name: :highlighted_content_banner)
+      content_block = Decidim::ContentBlock.find_by(organization:, scope_name: :homepage, manifest_name: :highlighted_content_banner)
       # The content block can be missing (e.g. an admin deleted it), so there is no banner to move
       next if content_block.nil?
 

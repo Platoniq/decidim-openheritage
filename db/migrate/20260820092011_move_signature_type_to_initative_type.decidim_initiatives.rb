@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 # This migration comes from decidim_initiatives (originally 20191002082220)
-# This file has been modified by `decidim upgrade:migrations` task on 2026-11-29 20:52:58 UTC
+# This file has been modified by `decidim upgrade:migrations` task on 2026-10-29 11:35:34 UTC
 class MoveSignatureTypeToInitativeType < ActiveRecord::Migration[5.2]
   class InitiativesType < ApplicationRecord
     self.table_name = :decidim_initiatives_types
