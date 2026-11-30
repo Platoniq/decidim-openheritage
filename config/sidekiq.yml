@@ -4,7 +4,7 @@
   - ["newsletters_opt_in", 1]
   - ["decidim_events", 1]
   - ["events", 1]
-  - ["metrics", 1]
+  - ["delete_inactive_participants", 1]
   - ["default", 1]
   - ["exports", 1]
   - ["translations", 1]
