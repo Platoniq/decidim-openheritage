@@ -1,0 +1,21 @@
+---
+ca:
+  devise:
+    mailer:
+      invite_private_user_soredi:
+        subject: "Welcome to SoReDI's Global CoP - Democracy and Civic Participation Cohort!"
+en:
+  devise:
+    mailer:
+      invite_private_user_soredi:
+        subject: "Welcome to SoReDI's Global CoP - Democracy and Civic Participation Cohort!"
+es:
+  devise:
+    mailer:
+      invite_private_user_soredi:
+        subject: "Welcome to SoReDI's Global CoP - Democracy and Civic Participation Cohort!"
+it:
+  devise:
+    mailer:
+      invite_private_user_soredi:
+        subject: "Welcome to SoReDI's Global CoP - Democracy and Civic Participation Cohort!"
